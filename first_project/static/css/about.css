@@ -1,0 +1,100 @@
+/* HERO ABOUT – HOYOVERSE STYLE */
+.about-hero {
+    padding: 130px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #1b1f3b, #2a2f55, #3b4480);
+    color: #ffffff;
+    background-size: cover;
+    position: relative;
+}
+
+.about-hero h1 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 0 4px 15px rgba(120, 150, 255, 0.6);
+}
+
+.about-hero p {
+    max-width: 700px;
+    margin: 18px auto;
+    font-size: 1.15rem;
+    color: #d5d8f7;
+    line-height: 1.6;
+}
+
+/* FEATURE BOX – FUTURISTIC */
+.feature-box {
+    padding: 30px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(120, 140, 255, 0.25);
+    color: #e6e8ff;
+    box-shadow: 0 10px 20px rgba(20, 25, 60, 0.25);
+    transition: 0.35s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 30px rgba(80, 90, 200, 0.45);
+}
+
+.feature-box i {
+    font-size: 42px;
+    color: #9db3ff;
+    text-shadow: 0 0 12px rgba(160, 180, 255, 0.7);
+}
+
+/* IMAGE – LIGHT GLOW */
+.about-img {
+    border-radius: 20px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    box-shadow: 0 15px 35px rgba(50, 70, 160, 0.35);
+    border: 2px solid rgba(140, 160, 255, 0.3);
+}
+
+/* STORY TEXT */
+.story-text {
+    padding: 10px 20px;
+    color: #d7dbff;
+}
+
+.story-text h2 {
+    color: #ffffff;
+    font-weight: 700;
+    text-shadow: 0 3px 12px rgba(150, 170, 255, 0.6);
+}
+
+/* WHY US – HOYOVERSE CARD */
+.why-us-box {
+    padding: 28px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 20px rgba(20, 30, 70, 0.25);
+    border: 1px solid rgba(150, 150, 255, 0.15);
+    text-align: center;
+    transition: 0.35s;
+}
+
+.why-us-box:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(70, 90, 200, 0.45);
+}
+
+.why-us-box i {
+    font-size: 34px;
+    color: #a9baff;
+    text-shadow: 0 0 10px rgba(150, 170, 255, 0.7);
+}
+
+.why-us-box h5 {
+    color: #ffffff;
+}
+
+.why-us-box p {
+    color: #cfd3ff;
+}

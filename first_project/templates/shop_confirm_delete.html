@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block body_block %}
+<div class="container py-5" style="margin-top: 80px;">
+    <h3>Delete Product</h3>
+    <p>Are you sure you want to delete "{{ product.name }}"?</p>
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a href="{% url 'shop' %}" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
+{% endblock %}

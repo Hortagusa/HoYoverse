@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body_block %}
+
+{% if shop %}
+<!-- Detail -->
+<div class="about wow fadeInUp" data-wow-delay="0.1s">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-5 col-md-6">
+                <div class="detail-img">
+                    <img src="{{ shop.image }}" alt="Image" style="width: 80%; height: 80%">
+                </div>
+            </div>
+            <div class="col-lg-7 col-md-6">
+                <div class="section-header text-left">
+                    <p>{{ shop.name }}</p>
+                    <p>{{ shop.price }}</p>
+                </div>
+                <div class="about-text">
+                    <p>
+                        {{ shop.description }}
+                    </p>
+                </div>
+            </div>
+        </div>
+        <a href="{% url 'edit_shop' shop.id %}" class="btn btn-outline-warning btn-sm">Edit</a>
+        <a href="{% url 'delete_shop' shop.id %}" class="btn btn-outline-danger btn-sm">Delete</a>
+        <a href="{% url 'add_to_cart' shop.id %}" class="btn btn-outline-success btn-sm">Add to Cart</a>
+    </div>
+</div>
+<!-- Shop Section -->
+<section class="py-5" style="margin-top: 80px; background: #000000;">
+    <div class="container">
+        <h2 class="text-center mb-4">Other Products</h2>
+
+        <!-- Nút Thêm sản phẩm -->
+        <div class="text-center mb-4">
+            <a href="{% url 'add_shop' %}" class="btn btn-success">Thêm sản phẩm</a>
+        </div>
+
+        <div class="row g-4">
+            {% if accShop %}
+            {% for acc in accShop %}
+            <!-- Product Item -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card">
+                    <img src="{{acc.image}}" class="card-img-top" alt="SP">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">{{acc.name}}</h5>
+                        <p class="card-text" style="color: white">{{acc.price}} Rmb</p>
+                        <a href="{% url 'shop_detail' acc.id %}" class="btn btn-outline-primary btn-sm">View</a>
+                        <a href="{% url 'edit_shop' acc.id %}" class="btn btn-outline-warning btn-sm">Edit</a>
+                        <a href="{% url 'delete_shop' acc.id %}" class="btn btn-outline-danger btn-sm">Delete</a>
+                        <a href="{% url 'add_to_cart' acc.id %}" class="btn btn-outline-success btn-sm">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+            {% else %}
+            <p>No products available.</p>
+            {% endif %}
+        </div>
+    </div>
+</section>
+{% else %}
+No access
+{% endif %}
+
+
+{% endblock %}

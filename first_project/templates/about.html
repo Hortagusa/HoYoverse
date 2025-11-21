@@ -1,0 +1,109 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body_block %}
+
+<!-- HERO ABOUT -->
+<section class="about-hero">
+    <h1>About Hoyoverse Store</h1>
+    <p>Chúng tôi mang đến trải nghiệm mua sắm chính thức cho các tín đồ Genshin Impact, Honkai Star Rail,
+        Honkai Impact 3rd và Zenless Zone Zero — nơi bạn có thể sở hữu những sản phẩm chất lượng, độc quyền
+        và được thiết kế dành riêng cho cộng đồng.</p>
+</section>
+
+<!-- OUR STORY -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-md-6 story-text">
+                <h2>Our Journey</h2>
+                <p class="mt-3">
+                    Hoyoverse Store được tạo ra dành cho cộng đồng yêu thích vũ trụ game của Hoyoverse.
+                    Từ Teyvat đến Herta Space Station, từ Zenless Zone Zero đến thế giới Honkai —
+                    chúng tôi mong muốn mang những sản phẩm đẹp nhất, ý nghĩa nhất đến tay người hâm mộ.
+                </p>
+                <p class="">
+                    Mỗi sản phẩm đều được chọn lọc kỹ lưỡng, đảm bảo tính thẩm mỹ, độ bền và phù hợp với phong cách
+                    từng tựa game. Đây không chỉ là merch — mà còn là cách để bạn mang theo thế giới mình yêu thích
+                    trong đời sống hàng ngày.
+                </p>
+            </div>
+            <div class="col-md-6">
+                <img src="{% static 'img/HoYoverse.jpg' %}" class="about-img" alt="Hoyoverse Artwork">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <i class="bi bi-stars"></i>
+                    <h5>Hỗ trợ cộng đồng</h5>
+                        <p>Chúng tôi đồng hành cùng game thủ Việt, mang đến trải nghiệm
+                            thú vị và kết nối cộng đồng sôi động.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <i class="bi bi-box-seam"></i>
+                    <h4 class="mt-3">Exclusive Collections</h4>
+                    <p>Các bộ sưu tập giới hạn theo mùa, sự kiện và nhân vật yêu thích của bạn.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <i class="bi bi-emoji-smile"></i>
+                    <h4 class="mt-3">Community First</h4>
+                    <p>Chúng tôi luôn lắng nghe phản hồi để mang lại trải nghiệm tốt nhất cho game thủ.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="py-5 bg-dark">
+    <div class="container">
+        <h2 class="text-center mb-4">Why Should You Choose Hoyoverse Store?</h2>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="why-us-box text-center">
+                    <i class="bi bi-shield-check"></i>
+                    <h5 class="mt-2">100% Chính Hãng</h5>
+                    <p class="">Cam kết sản phẩm chính thức được phân phối từ Hoyoverse.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="why-us-box text-center">
+                    <i class="bi bi-award"></i>
+                    <h5 class="mt-2">Chất Lượng Cao Cấp</h5>
+                    <p class="">Từng sản phẩm được thiết kế và hoàn thiện với tiêu chuẩn kiểm duyệt nghiêm ngặt.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="why-us-box text-center">
+                    <i class="bi bi-truck"></i>
+                    <h5 class="mt-2">Giao Hàng Nhanh</h5>
+                    <p class="">Đóng gói an toàn – giao hàng toàn quốc – hỗ trợ đổi trả.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="why-us-box text-center">
+                    <i class="bi bi-controller"></i>
+                    <h5 class="mt-2">Hỗ Trợ Game Thủ</h5>
+                    <p class="">Luôn ưu tiên cộng đồng — sự kiện, ưu đãi và quà tặng đặc biệt.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

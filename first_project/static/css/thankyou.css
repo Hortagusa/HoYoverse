@@ -1,0 +1,55 @@
+body {
+     background: linear-gradient(135deg, #fffaf0, #fdf5e6);
+     min-height: 100vh;
+     display: flex;
+     flex-direction: column;
+ }
+
+ .thank-card {
+     background: #fff;
+     max-width: 600px;
+     margin: 80px auto 40px auto;
+     padding: 40px;
+     border-radius: 20px;
+     box-shadow: 0 8px 30px rgba(212, 175, 55, 0.3);
+     border: 2px solid rgba(212, 175, 55, 0.5);
+     text-align: center;
+     animation: fadeInUp 1s ease forwards;
+ }
+
+ .thank-card i {
+     font-size: 60px;
+     color: #d4af37;
+     margin-bottom: 20px;
+ }
+
+ .btn-gold {
+     background-color: #d4af37;
+     color: #fff;
+     border-radius: 12px;
+     padding: 12px 25px;
+     font-size: 16px;
+     border: none;
+     transition: background 0.3s, transform 0.3s;
+ }
+
+ .btn-gold:hover {
+     background-color: #b8962e;
+     transform: translateY(-2px);
+ }
+
+ footer {
+     margin-top: auto;
+ }
+
+ @keyframes fadeInUp {
+     0% {
+         opacity: 0;
+         transform: translateY(30px);
+     }
+
+     100% {
+         opacity: 1;
+         transform: translateY(0);
+     }
+ }

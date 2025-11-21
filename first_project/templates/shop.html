@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body_block %}
+<!-- Shop Section -->
+<section class="py-5" style="margin-top: 80px; background: #000000;">
+    <div class="container">
+        <h2 class="text-center mb-4">Our Products</h2>
+
+        <!-- Nút Thêm sản phẩm -->
+        <div class="text-center mb-4">
+            <a href="{% url 'add_shop' %}" class="btn btn-success">Thêm sản phẩm</a>
+        </div>
+
+        <div class="row g-4">
+            {% if accShop %}
+            {% for acc in accShop %}
+            <!-- Product Item -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card">
+                    <img src="{{acc.image}}" class="card-img-top" alt="SP">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">{{acc.name}}</h5>
+                        <p class="card-text" style="color: white">{{acc.price}} Rmb</p>
+                        <a href="{% url 'shop_detail' acc.id %}" class="btn btn-outline-primary btn-sm">View</a>
+                        <a href="{% url 'edit_shop' acc.id %}" class="btn btn-outline-warning btn-sm">Edit</a>
+                        <a href="{% url 'delete_shop' acc.id %}" class="btn btn-outline-danger btn-sm">Delete</a>
+                        <a href="{% url 'add_to_cart' acc.id %}" class="btn btn-outline-success btn-sm">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+            {% else %}
+            <p>No products available.</p>
+            {% endif %}
+        </div>
+    </div>
+</section>
+{% endblock %}

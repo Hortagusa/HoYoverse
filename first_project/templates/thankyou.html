@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body_block %}
+<!-- Thank You Card -->
+<section class="thank-card">
+    <i class="bi bi-check-circle-fill"></i>
+    <h2 class="mb-3 fw-bold" style="color: black">Thank You for Your Order!</h2>
+    <p class="mb-4" style="color: black">Your order has been successfully placed. We will notify you once it ships.</p>
+    <a href="{% url 'shop' %}" class="btn btn-gold">Continue Shopping</a>
+</section>
+{% endblock %}

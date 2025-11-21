@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body_block %}
+<div class="hero text-center text-white d-flex align-items-center justify-content-center">
+    <div class="container">
+        <h1 class="display-3 fw-bold">HoYoverse Online Store</h1>
+        <p class="lead mb-4">Where you can find our games merchandise</p>
+        <a href="{% url 'shop' %}" class="btn btn-primary btn-lg">Shop Now</a>
+    </div>
+</div>
+<div id="carouselExample" class="carousel slide">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://cdn.vietgame.asia/wp-content/uploads/20230824182534/hoyoverse-gioi-thieu-ba-game-tai-gamescom-2023-opening-night-live-tin-game.jpg"
+                    class="d-block w-100">
+            </div>
+            <div class="carousel-item">
+                <img src="https://i.redd.it/more-of-8-5-elysia-v0-wnwik9oqhqhf1.png?width=1280&format=png&auto=webp&s=8c2e0c4a118e7d29c6118f66bfd2f12e09538b21"
+                    class="d-block w-100">
+            </div>
+            <div class="carousel-item">
+                <img src="https://upload-os-bbs.hoyolab.com/upload/2024/06/18/293574747/9dc196ecdd9c406390e1a065ff7acbec_8112643324834424044.jpg?x-oss-process=image%2Fresize%2Cs_1000%2Fauto-orient%2C0%2Finterlace%2C1%2Fformat%2Cwebp%2Fquality%2Cq_70"
+                    class="d-block w-100">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+</div>
+
+<section class="py-5" style="background: #000000;">
+    <div class="container">
+        <h2 class="text-center mb-5">Our Achievements</h2>
+        <div class="row g-4">
+            <div class="col-md-4 col-sm-6">
+                <div class="card">
+                    <img src="https://fastcdn.hoyoverse.com/content-v2/plat/160583/ad0d88ebea73ac91af6d84b955d641e0_5929020151028386091.jpg?x-oss-process=image/resize,w_800/quality,q_80"
+                        class="card-img-top" alt="Ring">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Công nghệ đột phá</h5>
+                        <p style="color:white">Tự phát triển engine riêng, tối ưu hoá hình ảnh
+                            và trải nghiệm trên mọi nền tảng.</p>
+                        <p class="fw-bold" style="color:white">Tech Otakus Save The World</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="card">
+                    <img src="https://fastcdn.hoyoverse.com/content-v2/plat/101542/75782bc387dad6e9a05d05384338932a_6039974739643878100.png"
+                        class="card-img-top" alt="Ring">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Tầm ảnh hưởng quốc tế</h5>
+                        <p style="color:white">Hiện diện tại hơn 20 quốc gia, với cộng đồng hàng triệu
+                            người chơi tích cực.</p>
+                        <p class="fw-bold" style="color:white">Toàn cầu</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="card">
+                    <img src="https://fastcdn.hoyoverse.com/content-v2/plat/160640/eedce7d738b8cbc76eda42f335d76261_1425700459405479032.png?x-oss-process=image/resize,w_800/quality,q_80"
+                        class="card-img-top" alt="Ring">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Đa dạng đối tượng</h5>
+                        <p style="color:white">Nhiều thể loại khác nhau (phiêu lưu, giải đố, kĩ năng,...)
+                            phù hợp với mọi lứa tuổi.</p>
+                        <p class="fw-bold" style="color:white">Phù hợp với mọi lứa tuổi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
